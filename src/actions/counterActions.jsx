@@ -1,0 +1,9 @@
+// Task 4- (Action Creators)
+
+export const increment = () => ({
+    type: "INCREMENT"
+});
+
+export const decrement = () => ({
+    type: "DECREMENT"
+});
